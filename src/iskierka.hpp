@@ -1164,19 +1164,6 @@ private:
         }
     };
 
-    void leftTrim(std::string& value) const
-    {
-        for (size_t i = 0; i < value.size(); i++) {
-            if (! isSpace(value[i])) {
-                if (i != 0) {
-                    value = value.substr(i);
-                }
-                
-                return;
-            }
-        }
-    };
-
     void rightTrim(std::string& value) const
     {
         const int64_t end = static_cast<int64_t>(value.size()) - 1;
