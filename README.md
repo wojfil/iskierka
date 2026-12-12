@@ -3,18 +3,24 @@
 
 # Iskierka
 
-Iskierka is a declarative programming language whose purpose is to associate natural language text with programming language code.
+Iskierka is a declarative programming language for grammar definitions. It uses pairs of structures resembling stochastic Lindenmayer systems to express the correlations between a natural language and a programming language.
+
+"Hello, world" in Iskierka:
 
 ```
 #output
-do something
-print('hello, world');
+i want a hello world app
+print("hello, world");
 ```
+
+## External links
+
+- [YouTube presentation video](https://www.youtube.com/watch?v=K9qMruw7TdI)
 
 ## IskierkaGen
 
-IskierkaGen establishes an infinite source of synthetic data for AI based on rules from some Iskierka codebase.
-It constructs pairs of random strings (natural language text and programming language code) that are correlated.
+IskierkaGen establishes an infinite source of pseudorandom synthetic data for AI based on rules from some Iskierka codebase.
+It constructs pairs of strings (natural language text and programming language code) that are correlated.
 See below the animated process of Perun2 code generation along with text in English.
 
 ![Codegen example](perun2gen.gif)
@@ -23,11 +29,7 @@ See below the animated process of Perun2 code generation along with text in Engl
 
 This is a context-free rewriting system similar to the Lindenmayer system ([link](https://en.wikipedia.org/wiki/L-system)). We define production rules and at runtime they are applied to variables until only constants are left. 
 
-There are several differences between Iskierka and L-systems. The most notable one is that we produce two strings at once and variables are treated as inseparable pairs of strings. The system is stochastic as we can assign multiple production rules to one variable. If the same variable appears more than once in a production rule, then randomization is performed only once locally and all variable instances get the same value. Unlike the classic Lindenmayer system, we have to use the depth-first algorithm for variable evaluation here.
-
-## External links
-
-- [YouTube presentation video](https://www.youtube.com/watch?v=Y6TnbvZ4cko)
+There are several differences between Iskierka and L-systems. The most notable one is that we produce two strings at once and variables are treated as inseparable pairs of strings. The system is stochastic as we can assign multiple production rules to one variable. If the same variable appears more than once in a production rule, then randomization is performed only once locally and all variable instances get the same value. The implementation from this repository uses the depth-first algorithm for variable evaluation.
 
 ## Implementation
 
@@ -38,7 +40,7 @@ As a result, Iskierka can be used from both C++ and Python.
 
 ## Codebases
 
-Initially, Iskierka has been designed by WojFil Games for code generation of the Perun2 programming language.
+Initially, Iskierka was designed by WojFil Games for code generation of the Perun2 programming language.
 Go [here](https://github.com/wojfil/perun2-iskierka) to see an example Iskierka codebase prepared for Perun2.
 
 ## Other links
