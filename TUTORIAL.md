@@ -1,8 +1,8 @@
 
 # IskierkaGen quick tutorial
 
-Create an empty directory named 'data'.
-Inside this directory, make a file 'output.iski'.
+Create an empty directory named *data*.
+Inside this directory, make a file *output.iski*.
 We will write code here.
 
 Iskierka code consists of *rules*.
